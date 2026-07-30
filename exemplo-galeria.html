@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Galeria — teste de URL</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: whitesmoke;
+      color: #163a40;
+      padding: 40px 20px;
+    }
+    .container { max-width: 900px; margin: 0 auto; text-align: center;}
+    h1 { font-size: 30px; margin-bottom: 6px; }
+    .sub { color: #5e6e6e; margin-bottom: 28px; }
+
+    
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      align-items: center;
+      justify-content: center;
+      display: inline;
+    }
+    .card img {
+      max-width: 500px;   /* trava so o exagero; nao estica as pequenas */
+    }
+    .card .legenda {
+      padding: 10px 12px;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+      color: #037a87;
+      overflow-wrap: anywhere;
+    }
+    video{
+      margin-left: 640px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Meu artista favorito</h1>
+    <p class="sub"></p>
+
+    <div class="galeria">
+      <div class="card">
+        <img src="https://res.cloudinary.com/pqnc6p61/image/upload/e_grayscale,w_350,f_auto,q_auto/GettyImages-2225147_lkbk6e.jpg" alt="imagem preto e branco">
+        <div class="legenda"></div>
+      </div>
+      <div class="card">
+        <img src="https://res.cloudinary.com/pqnc6p61/image/upload/w_150,f_auto,q_auto/nirvana-kurt-cobain-630x420_0_c4gucb.jpg" alt="imagem pequena">
+        <div class="legenda"></div>
+      </div>
+      <div class="card">
+        <img src="https://res.cloudinary.com/pqnc6p61/image/upload/w_80,f_auto,q_auto/fcb68188f320badf3e7be6afb0854ab3_dbvkrs.jpg" alt="imagem quadrada">
+        <div class="card">
+          <div class="legenda"></div>
+        </div>
+        <div class="legenda"></div>
+      </div>
+    </div>
+  </div>
+  <video controls src="https://res.cloudinary.com/pqnc6p61/video/upload/w_650,f_auto,q_auto/nirvana-smells-like-teen-spirit_924811_1_qosuye.mp4"></video>
+</body>
+</html>
